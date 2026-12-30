@@ -6,7 +6,7 @@ ARCH=$(uname -m)
 
 echo "Installing package dependencies..."
 echo "---------------------------------------------------------------"
-pacman -Syu --noconfirm hicolor-icon-theme sdl3_image sdl3_mixer sdl3_ttf
+pacman -Syu --noconfirm glslang hicolor-icon-theme sdl3_image sdl3_mixer sdl3_ttf
 
 echo "Installing debloated packages..."
 echo "---------------------------------------------------------------"
